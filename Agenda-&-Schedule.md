@@ -27,11 +27,11 @@ Section 3 - Tools and resources for the Bioinformatician
 Show how to find raw or derived data and download it so it can be used by tools/libraries such as ScanPy and Seurat. Move it to a computational infrastructure such as Terra. Show how a user can upload data and use the tools/pipelines developed by BICCN
 
 Tentative Schedule for Section 3  
-
 12:00 - 12:30  - Intro to Terra/NeMO Portal, Search For Data, and Data Download  
 12:30 -  1:40 - Run your Workflows  
 1:40 -  2:30 - Explore data using Notebooks  
 2:30 -  2:45 - Break  
 2:45 -  3:15 - Broad Single Cell Portal  
 3:15 -  3:45 - Wrap-up  
+
 Section 4 - Workshop Wrap-up  
