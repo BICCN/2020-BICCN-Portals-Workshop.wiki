@@ -11,7 +11,9 @@ Query and exploration of genes, cells, anatomic region. Will include exploration
 
 Tentative Schedule for Section 2
 12:45 - 1:45 NeMO Analytics
+
 1:45 - 2:00 Break
+
 2:00 - 4:00 bio tools 2 and 3
 
 Lunch with Gap Analysis (Genome Browser/ECO discussion)
