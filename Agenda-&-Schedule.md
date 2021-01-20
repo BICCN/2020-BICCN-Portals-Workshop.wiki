@@ -1,4 +1,4 @@
-## Day 1: January 20th 2020 ##
+## Day 1: January 20th 2021 ##
 12:00 PM - 4:00 PM Eastern
 
 Section 1 - Overview of the ecosystem (12:00-12:45)
