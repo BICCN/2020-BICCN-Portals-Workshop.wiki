@@ -19,7 +19,7 @@ Tentative Schedule for Section 2
 
 Lunch with Gap Analysis (Genome Browser/ECO discussion)
 
-## Day 2: January 27th 2020 ##
+## Day 2: January 27th 2021 ##
 12:00 PM - 4:00 PM Eastern
 
 Section 3 - Tools and resources for the Bioinformatician
